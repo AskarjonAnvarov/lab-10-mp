@@ -1,0 +1,24 @@
+name: lab10
+description: Flutter Firebase Lab Project
+publish_to: 'none'
+version: 1.0.0+1
+
+
+environment:
+sdk: ">=2.18.0 <4.0.0"
+
+
+dependencies:
+flutter:
+sdk: flutter
+firebase_core: ^3.0.0
+firebase_auth: ^5.0.0
+
+
+dev_dependencies:
+flutter_test:
+sdk: flutter
+
+
+flutter:
+uses-material-design: true
